@@ -1,0 +1,5 @@
+defaults: [dataset, scattering, training]
+run: {name: cnn}
+model:
+  name: cnn
+  params: {width: 32, n_mid: 2}

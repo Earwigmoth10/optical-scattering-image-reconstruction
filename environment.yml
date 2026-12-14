@@ -1,0 +1,16 @@
+name: scattering-recon
+channels: [conda-forge, pytorch]
+dependencies:
+  - python=3.12
+  - pytorch>=2.2
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - pyyaml
+  - scikit-image
+  - pillow
+  - tabulate
+  - pytest
+  - jupyter
+  - nbformat

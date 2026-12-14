@@ -1,0 +1,13 @@
+# Versions below are those the results in this repository were produced with (Python 3.12).
+torch>=2.2
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+PyYAML>=6.0
+scikit-image>=0.22      # used only in tests (SSIM / PSNR cross-checks)
+Pillow>=10.0
+tabulate>=0.9           # markdown tables
+pytest>=8.0
+jupyter>=1.0            # only needed to re-run the notebooks
+nbformat>=5.9

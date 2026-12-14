@@ -1,0 +1,15 @@
+# Simulation-based study: all measurements are produced by the forward model y = |H x|^2 + n.
+scattering:
+  operator: memory_effect          # shift-invariant coherent operator (see research/mathematical_model.md)
+  pupil_fraction: 1.0              # band-limit of the scattered component (speckle grain size)
+  train_diffuser_seeds: [0, 1, 2, 3, 4, 5, 6, 7]
+  unseen_diffuser_seeds: [1000, 1001, 1002, 1003]   # never used for training / validation
+  train_alphas: [0.3, 0.5, 0.7]    # scattered-energy fractions seen during training
+  eval_alphas: [0.1, 0.3, 0.5, 0.7, 0.9, 1.0]       # 0.1, 0.9, 1.0 are unseen strengths
+  noise_train: medium
+  noise_levels:                    # peak_photons: photons at unit intensity; read_sigma in intensity units
+    clean:  {peak_photons: null, read_sigma: 0.0}
+    low:    {peak_photons: 2000, read_sigma: 0.002}
+    medium: {peak_photons: 500,  read_sigma: 0.01}
+    high:   {peak_photons: 100,  read_sigma: 0.03}
+  simulation_seed: 12345

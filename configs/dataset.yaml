@@ -1,0 +1,11 @@
+# Source images: Fashion-MNIST (MIT licence), resized to image_size x image_size.
+dataset:
+  name: fashion_mnist
+  image_size: 32
+  n_train: 4000        # source images for training (each observed through ONE random medium)
+  n_val: 500
+  n_test: 500          # taken from the official test split (disjoint from train/val)
+  split_seed: 0
+  raw_dir: data/raw/fashion_mnist
+  processed_file: data/processed/fashion_mnist_32.npz
+  simulated_dir: data/simulated

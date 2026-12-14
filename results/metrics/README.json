@@ -1,0 +1,3 @@
+{
+  "note": "bootstrap CIs are over test images only; single training seed per model"
+}

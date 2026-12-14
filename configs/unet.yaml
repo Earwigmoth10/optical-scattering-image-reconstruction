@@ -1,0 +1,5 @@
+defaults: [dataset, scattering, training]
+run: {name: unet}
+model:
+  name: unet
+  params: {base: 16, depth: 3}

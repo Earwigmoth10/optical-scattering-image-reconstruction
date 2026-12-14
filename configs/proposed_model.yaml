@@ -1,0 +1,5 @@
+defaults: [dataset, scattering, training]
+run: {name: proposed}
+model:
+  name: proposed
+  params: {base: 16, depth: 3, multiscale: true, residual: true, attention: true}

@@ -1,0 +1,19 @@
+training:
+  seed: 0
+  device: auto            # auto = CUDA if available, otherwise CPU
+  batch_size: 64
+  epochs: 20
+  optimizer: adam
+  lr: 0.002
+  weight_decay: 0.0
+  scheduler: cosine       # cosine | plateau | none
+  grad_clip: 1.0
+  early_stopping_patience: 10
+  resume: true            # continue from checkpoints/<run>/last.pt if it exists
+  num_workers: 0
+
+loss:                     # L = w_mse*MSE + w_mae*MAE + w_ssim*(1-SSIM) + w_phys*L_phys
+  mse: 1.0
+  mae: 0.0
+  ssim: 0.2
+  phys: 0.0
