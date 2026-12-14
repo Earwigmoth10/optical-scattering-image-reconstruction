@@ -49,23 +49,23 @@ Notebook `01` inspects the simulated measurements before any model is trained.
 
 **Original images vs. simulated measurements**
 
-![Original vs measurement](<img width="1425" height="421" alt="01_original_vs_measurement" src="https://github.com/user-attachments/assets/7ef86a0d-0851-46ff-a9ec-deb7a538c616" />)
+<img width="1425" height="421" alt="01_original_vs_measurement" src="https://github.com/user-attachments/assets/6c9f8cc1-43a7-43b7-ad2e-c5a9ca2d118a" />
 
 **Effect of increasing scattering strength α**
 
-![Scattering strength comparison](results/figures/02_scattering_strength_comparison.png)
+<img width="1413" height="464" alt="02_scattering_strength_comparison" src="https://github.com/user-attachments/assets/886cc92c-3211-4b99-8244-077653476825" />
 
 **Intensity statistics: simulated speckle vs. theory**
 
-![Intensity distribution](results/figures/03_intensity_distribution.png)
+<img width="1157" height="532" alt="03_intensity_distribution" src="https://github.com/user-attachments/assets/69faf110-6140-4614-a157-f50ad7ddc363" />
 
 **Noise levels (clean, low, medium, high)**
 
-![Noise levels](results/figures/04_noise_levels.png)
+<img width="960" height="260" alt="04_noise_levels" src="https://github.com/user-attachments/assets/70092e3c-24a1-4a02-94b9-df02b1e308d1" />
 
 **Different random media at the same scattering strength**
 
-![Different media, same strength](results/figures/05_different_media_same_strength.png)
+<img width="1076" height="239" alt="05_different_media_same_strength" src="https://github.com/user-attachments/assets/99f1fe6f-571c-4179-b791-6d46066af053" />
 
 ## Methods compared
 
@@ -111,23 +111,23 @@ Full tables and discussion: [`research/final_research_report.md`](research/final
 
 **Seen media, α = 0.3**
 
-![Comparison, seen media, alpha 0.3](results/reconstructions/comparison_seen_a0.3.png)
+<img width="1332" height="1625" alt="comparison_seen_a0 3" src="https://github.com/user-attachments/assets/4544f555-db9f-4f69-b3c7-5049231a33e7" />
 
 **Unseen media, α = 0.5**
 
-![Comparison, unseen media, alpha 0.5](results/reconstructions/comparison_unseen_a0.5.png)
+<img width="1332" height="1625" alt="comparison_unseen_a0 5" src="https://github.com/user-attachments/assets/bed4c0bd-c456-463c-b15f-a122e7e2627d" />
 
 **Unseen media, α = 0.9 (strong scattering)**
 
-![Comparison, unseen media, alpha 0.9](results/reconstructions/comparison_unseen_a0.9.png)
+<img width="1332" height="1625" alt="comparison_unseen_a0 9" src="https://github.com/user-attachments/assets/5eb9e095-5cf8-40f0-9ab9-94b681aeb559" />
 
 **Strength sweep on unseen media**
 
-![Strength sweep, unseen media](results/reconstructions/strength_sweep_unseen_media.png)
+<img width="1185" height="924" alt="strength_sweep_unseen_media" src="https://github.com/user-attachments/assets/8ffac198-e68e-49cf-879a-3c639f7183a7" />
 
 **Example reconstruction (measurement, reconstruction, ground truth)**
 
-![Example reconstruction](results/reconstructions/example_reconstruction.png)
+<img width="1076" height="374" alt="example_reconstruction" src="https://github.com/user-attachments/assets/c978991e-a70a-4e7d-8bc3-c18c38d86181" />
 
 ### Quantitative experiments
 
@@ -135,19 +135,19 @@ Full tables and discussion: [`research/final_research_report.md`](research/final
 
 | PSNR | SSIM |
 |---|---|
-| ![PSNR vs strength](results/figures/exp2_psnr_vs_scattering_strength.png) | ![SSIM vs strength](results/figures/exp2_ssim_vs_scattering_strength.png) |
+| ![PSNR vs strength]<img width="734" height="578" alt="exp2_psnr_vs_scattering_strength" src="https://github.com/user-attachments/assets/fca7ec86-9624-4948-b8ac-7ed0be5ccbba" />| ![SSIM vs strength]<img width="737" height="578" alt="exp2_ssim_vs_scattering_strength" src="https://github.com/user-attachments/assets/511cac37-ac80-4cf9-8159-cf69dee98689" />|
 
 **Experiment 3: noise robustness (unseen media, α = 0.5)**
 
-![PSNR vs noise](results/figures/exp3_psnr_vs_noise.png)
+![PSNR vs noise]<img width="731" height="578" alt="exp3_psnr_vs_noise" src="https://github.com/user-attachments/assets/9c939f9b-8bbb-4e1e-b634-bf980e96a777" />
 
 **Experiment 6: effect of training-set size**
 
-![PSNR vs training size](results/figures/exp6_psnr_vs_training_size.png)
+![PSNR vs training size]<img width="741" height="578" alt="exp6_psnr_vs_training_size" src="https://github.com/user-attachments/assets/8994508a-7c7d-4686-a050-c87f24fd4510" />
 
 ### Training behaviour
 
-![Training curves](results/figures/training_curves.png)
+![Training curves]<img width="1634" height="573" alt="training_curves" src="https://github.com/user-attachments/assets/c58ba9e5-4ef3-48a3-9777-b271e2585d3b" />
 
 ## Repository layout
 ```
