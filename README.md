@@ -49,7 +49,7 @@ Notebook `01` inspects the simulated measurements before any model is trained.
 
 **Original images vs. simulated measurements**
 
-![Original vs measurement](results/figures/01_original_vs_measurement.png)
+![Original vs measurement](<img width="1425" height="421" alt="01_original_vs_measurement" src="https://github.com/user-attachments/assets/7ef86a0d-0851-46ff-a9ec-deb7a538c616" />)
 
 **Effect of increasing scattering strength α**
 
