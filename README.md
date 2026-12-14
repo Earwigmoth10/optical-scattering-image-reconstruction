@@ -135,19 +135,19 @@ Full tables and discussion: [`research/final_research_report.md`](research/final
 
 | PSNR | SSIM |
 |---|---|
-| ![PSNR vs strength]<img width="734" height="578" alt="exp2_psnr_vs_scattering_strength" src="https://github.com/user-attachments/assets/fca7ec86-9624-4948-b8ac-7ed0be5ccbba" />| ![SSIM vs strength]<img width="737" height="578" alt="exp2_ssim_vs_scattering_strength" src="https://github.com/user-attachments/assets/511cac37-ac80-4cf9-8159-cf69dee98689" />|
+| <img width="734" height="578" alt="exp2_psnr_vs_scattering_strength" src="https://github.com/user-attachments/assets/fca7ec86-9624-4948-b8ac-7ed0be5ccbba" />| <img width="737" height="578" alt="exp2_ssim_vs_scattering_strength" src="https://github.com/user-attachments/assets/511cac37-ac80-4cf9-8159-cf69dee98689" />|
 
 **Experiment 3: noise robustness (unseen media, α = 0.5)**
 
-![PSNR vs noise]<img width="731" height="578" alt="exp3_psnr_vs_noise" src="https://github.com/user-attachments/assets/9c939f9b-8bbb-4e1e-b634-bf980e96a777" />
+<img width="731" height="578" alt="exp3_psnr_vs_noise" src="https://github.com/user-attachments/assets/9c939f9b-8bbb-4e1e-b634-bf980e96a777" />
 
 **Experiment 6: effect of training-set size**
 
-![PSNR vs training size]<img width="741" height="578" alt="exp6_psnr_vs_training_size" src="https://github.com/user-attachments/assets/8994508a-7c7d-4686-a050-c87f24fd4510" />
+<img width="741" height="578" alt="exp6_psnr_vs_training_size" src="https://github.com/user-attachments/assets/8994508a-7c7d-4686-a050-c87f24fd4510" />
 
 ### Training behaviour
 
-![Training curves]<img width="1634" height="573" alt="training_curves" src="https://github.com/user-attachments/assets/c58ba9e5-4ef3-48a3-9777-b271e2585d3b" />
+<img width="1634" height="573" alt="training_curves" src="https://github.com/user-attachments/assets/c58ba9e5-4ef3-48a3-9777-b271e2585d3b" />
 
 ## Repository layout
 ```
